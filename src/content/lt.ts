@@ -150,6 +150,7 @@ const kasEsu = {
       {
         title: "Kvalifikacijos kėlimas",
         items: [
+          "Seminaras „Kaip pasirinkti lauko teoriją, suderinamą su pamatiniais geštalto terapijos principais?“. Jean Marie Robine. Online, 2026 m. lapkričio 17 d.",
           "Gestalt Associates Training Los Angeles (GATLA) European Summer Residential Gestalt Therapy Training Program. Brno, Čekija, 2026 m. liepos 19-31 d.",
           "Paskaita „Agresija kaip kontakto trūkis“. Juraj Rektor, M.D. Online, 2026 m. kovo 4 d.",
           "10-oji Vilniaus savižudybių intervencijos metodų konferencija. VU Psichologijos instituto Suicidologijos tyrimų centras. Online, 2025 m. gruodžio 5 d.",
@@ -318,7 +319,7 @@ const duk = {
     {
       question: "Kiek kainuoja konsultacija?",
       answer: [
-        "Vienos 50 minučių sesijos kaina darbo dienomis yra 35 EUR, savaitgaliais ir švenčių dienomis – 45 EUR.",
+        "Vienos 50 minučių sesijos kaina darbo dienomis yra 40 EUR, savaitgaliais ir švenčių dienomis – 50 EUR.",
         "Atsiskaityti galima grynaisiais arba bankiniu pavedimu.",
       ],
     },
